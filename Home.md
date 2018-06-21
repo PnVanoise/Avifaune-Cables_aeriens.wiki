@@ -1,5 +1,5 @@
-Welcome to the Avifaune-Cables_aeriens wiki!
+Application pyramid:
 
- - [[Database update|Database update]]
+ - [[Mise à jour de la BDD|Database update]]
  - [[Configuration des profils|Configuration des profils]]
 
