@@ -1,0 +1,1 @@
+Pour configurer quels organismes correspondent au profils — ENEDIS/OGM/RTE —, il faut renseigner dans les fichiers `developement.ini` et `production.ini`:
