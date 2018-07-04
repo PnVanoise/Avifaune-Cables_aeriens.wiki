@@ -7,4 +7,6 @@ profile.ogm = 99
 profile.rte = 3
 ```
 
-Les valeurs correspondent aux ids des organismes dans la table `utilisateurs.bib_organismes`
+Les valeurs correspondent aux ids des organismes dans la table `utilisateurs.bib_organismes`.
+
+Après avoir changé les valeurs dans le [`production.ini`](https://github.com/PnVanoise/Avifaune-Cables_aeriens/blob/master/production.ini), il est nécéssaire de redémarrer apache.
